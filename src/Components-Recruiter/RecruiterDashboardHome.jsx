@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom';
 import ProductLogo from '../assets/RegistrationAssets/Eduhire.png'
 import DashboardIC from '../assets/AdminAssets/Icon-Dashboard.png'
 import SettingsIC from '../assets/AdminAssets/SettingsAdmin.png'
@@ -26,6 +27,7 @@ import Footer from '../Components-LandingPage/Footer'
 import RecruiterDashboard from './RecruiterDashboard'
 
 const RecruiterDashboardHome = () => {
+    const navigate = useNavigate();
     const [activetab,setActivetab]=useState('Dashboard');
     const [view,setView]=useState("Maximize")
 
@@ -91,9 +93,8 @@ const RecruiterDashboardHome = () => {
             </div>
             )}
             <div className='AdminDashboard-Mainsec'>
-                {activetab==='Dashboard'&&(
-                    <RecruiterDashboard/>
-                )}
+                {activetab==='Dashboard'&&(<RecruiterDashboard/>)}
+                {activetab==='Logout' && (navigate('/PRP_Portal/Login/Recruiter'))}
             </div>
         </div>
         </>

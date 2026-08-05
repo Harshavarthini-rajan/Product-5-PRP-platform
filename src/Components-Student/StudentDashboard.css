@@ -107,11 +107,13 @@
 .student-dashboard-card-content {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    justify-content:space-around;
+    /* gap: 10px; */
 }
 
 .student-dashboard-card-content h2 {
     font-size: 30px;
+    margin: 0;
     font-weight: 900;
 }
 
@@ -126,6 +128,7 @@
     height: 8px;
     background: rgba(255, 255, 255, 0.45);
     border-radius: 50px;
+    margin-top: -70px;
 }
 
 .student-dashboard-progress-fill {
@@ -349,12 +352,12 @@
     background: #eef1ff;
     border: 1px solid #cfd5ef;
     border-radius: 10px;
-    padding: 14px;
+    padding: 10px;
     font-size: 13px;
     font-weight: 700;
     color: #18253f;
     line-height: 1.5;
-    width: 220px;
+    width: 210px;
 }
 
 .student-dashboard-task-right small {
@@ -692,7 +695,7 @@
     height: 180px;
     position: relative;
     flex-shrink: 0;
-    margin: 15px;
+    /* margin: 15px; */
 }
 
 .student-dashboard-chart-text {
@@ -713,7 +716,7 @@
 .student-dashboard-legend-item {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 15px;
 }
 
 .student-dashboard-dot {
@@ -724,6 +727,7 @@
 
 .student-dashboard-legend-item p {
     font-size: 14px;
+    margin-left: -10px;
     color: #30364D;
 }
 
@@ -746,8 +750,8 @@
     display: flex;
     align-items: center;
     gap: 16px;
-    /* margin-bottom: 28px; */
-    margin-left: 15px;
+    margin-bottom: 20px;
+    margin-left: 10px;
 }
 
 .student-dashboard-task-row:last-child {
@@ -872,7 +876,7 @@
     }
 
     .student-dashboard-task-note {
-        width: 100%;
+        width: 80%;
         padding: 10px;
         font-size: 12px;
     }
