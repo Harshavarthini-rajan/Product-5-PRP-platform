@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './AdminLogin.css'
+import Back from "../assets/LoginAssets/BackIcon.png";
 import ProductLogo from '../assets/LoginAssets/EduHireAdmin.png'
 import adminimg from '../assets/LoginAssets/AdminLoginSub.png'
 import EyeImg from "../assets/RegistrationAssets/EyeIcon.png";
@@ -83,6 +84,9 @@ const AdminLogin = () => {
                 <div className='AdminLogin-Welcome-Screen'>
                     <div>
                     <div className='AdminLogin-Logo-Title'>
+                        <div onClick={()=>navigate('/PRP_Portal')} style={{display:"flex" ,padding:"5px 10px",borderRadius:"6px",outline:"none",border:"none",background:"black",marginLeft:"-60px",marginRight:"20px"}}>
+                            <img src={Back} alt="back btn" width={15} />
+                        </div>
                         <img src={ProductLogo} width={40} alt="" />
                         <div className='AdminLogin-Title'>
                             <h4>EDUHIRE</h4>
