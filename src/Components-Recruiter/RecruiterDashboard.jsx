@@ -5,7 +5,7 @@ import InterviewsToday from '../assets/RecruiterAssets/IntToday.png'
 import NewApplications from '../assets/RecruiterAssets/NewApp.png'
 import Placements from '../assets/RecruiterAssets/Placements.png'
 import AIInsights from '../assets/RecruiterAssets/AIInsights.png'
-import Calendar from '../assets/RecruiterAssets/Calendar.png'
+import Calendar from '../assets/RecruiterAssets/Calender.png'
 import Profile from "../assets/TCAssets/Trainerprof.png";
 import ThreeDots from '../assets/RecruiterAssets/ThreeDots.png'
 import Available from '../assets/RecruiterAssets/Available.png'
@@ -154,7 +154,6 @@ const interviews= [
 
     return (
         <div className="Rec-Dashboard-container">
-            <DashboardHeader role={'Recruiter'} userName={userName}/>
             <div className="Rec-Dashboard-header">
                 <h1 className="Rec-Dashboard-welcome-title">
                     Welcome back, <span className="Rec-Dashboard-highlight">{userName}</span>!
@@ -231,7 +230,7 @@ const interviews= [
                                             <div className="Rec-Dashboard-user-cell">
                                                 <img src={item.avatar} alt={item.candidateName} className="Rec-Dashboard-avatar" />
                                                 <div className='Rec-Dashboard-user-details'>
-                                                <strong>{item.candidateName}</strong>
+                                                <h4>{item.candidateName}</h4>
                                                 <p className={`Rec-Dashboard-score-badge ${item.scoreClass}`}>{item.score}</p>
                                                 </div>
                                             </div>
@@ -244,7 +243,7 @@ const interviews= [
                                         </td>
                                         <td>
                                             <div className="Rec-Dashboard-schedule-cell">
-                                                <strong>{item.time}</strong>
+                                                <h4>{item.time}</h4>
                                                 <p className={item.typeClass}>{item.type}</p>
                                             </div>
                                         </td>

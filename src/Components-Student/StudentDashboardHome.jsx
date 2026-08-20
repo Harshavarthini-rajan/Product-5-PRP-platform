@@ -25,8 +25,16 @@ import Maximize from '../assets/AdminAssets/Maximize.png'
 import StudentDashboard from './StudentDashboard'
 import Modalbox from '../Reusable-Components/Modalbox'
 import { useNavigate } from 'react-router-dom'
+import DashboardHeader from '../Reusable-Components/DashboardHeader'
+import StudentProfile from './StudentProfile'
+import { useData } from '../DataProvider'
 
 const StudentDashboardHome = () => {
+    const { user} = useData();
+
+    const userId = 'STD-001'
+    const currentUser = user.Student.find(u => u.id === userId);
+
     const navigate = useNavigate();
     const [activetab,setActivetab]=useState('Dashboard');
     const [view,setView]=useState("Maximize")
@@ -96,6 +104,7 @@ const StudentDashboardHome = () => {
                     {sidebar.map((list,index)=>
                     <div key={index}
                     onClick={() => handleTabClick(list.title)}
+                    title={list.title}
                     className={activetab=== list.title ? 'AdminDashboard-Sidebar-Item-cont-Active' : 'AdminDashboard-Sidebar-Item-cont'}>
                     
                     <img src={activetab===list.title? list.Active : list.icon} alt="AdminDashboard" width={25} />
@@ -107,8 +116,12 @@ const StudentDashboardHome = () => {
             </div>
             )}
             <div className='AdminDashboard-Mainsec'>
+                <DashboardHeader role={currentUser.designation} userName={currentUser.userName}/>
                 {activetab==='Dashboard' && (
-                    <StudentDashboard/>
+                    <StudentDashboard currentUser={currentUser}/>
+                )}  
+                {activetab==='Profile' && (
+                    <StudentProfile currentUser={currentUser}/>
                 )}     
                 
             </div>

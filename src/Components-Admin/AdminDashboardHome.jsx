@@ -19,6 +19,7 @@ import Minimize from '../assets/AdminAssets/Minimize.png'
 import Maximize from '../assets/AdminAssets/Maximize.png'
 import './AdminDashboardHome.css'
 import AdminDashboard from './AdminDashboard'
+import AdminProfile from './AdminProfile'
 import Modalbox from '../Reusable-Components/Modalbox'
 
 const AdminDashboardHome = () => {
@@ -87,6 +88,7 @@ const AdminDashboardHome = () => {
                     {sidebar.map((list,index)=>
                     <div key={index}
                     onClick={()=>handleTabClick(list.title)}
+                    title={list.title}
                     className={activetab=== list.title ? 'AdminDashboard-Sidebar-Item-cont-Active' : 'AdminDashboard-Sidebar-Item-cont'}>
                     
                     <img src={activetab===list.title? list.Active : list.icon} alt="AdminDashboard" width={25} />
@@ -99,6 +101,7 @@ const AdminDashboardHome = () => {
             )}
             <div className='AdminDashboard-Mainsec'>
                 {activetab==="Dashboard" && (<AdminDashboard/>)}
+                {activetab==="Profile" && (<AdminProfile/>)}
 
             </div>
         </div>
