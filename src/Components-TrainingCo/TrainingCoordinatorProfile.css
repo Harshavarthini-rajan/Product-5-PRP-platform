@@ -40,8 +40,8 @@
 .TCProfile-contact-item{
   color: #ffffffc7;
   display: flex;
-  gap: 7px;
   align-items: center;
+  gap: 7px;
   margin: 7px 0;
 }
 
